@@ -1,0 +1,14 @@
+# Rust build artifacts — don't upload to Vercel
+target/
+
+# Git history
+.git/
+
+# Dev files
+*.rs
+Cargo.toml
+Cargo.lock
+tests/
+src/
+examples/
+.github/
